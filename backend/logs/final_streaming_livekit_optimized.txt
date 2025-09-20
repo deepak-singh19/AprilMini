@@ -1,0 +1,449 @@
+2025-09-20 03:43:38,060 DEV   livekit.agents [watcher.py:84]: Watching /Users/deepaksingh/Desktop/April/backend
+2025-09-20 03:43:40,303 INFO  livekit.agents [worker.py:390]: starting worker
+2025-09-20 03:43:40,554 INFO  livekit.agents [worker.py:801]: registered worker
+2025-09-20 03:43:48,411 INFO  livekit.agents [worker.py:576]: shutting down worker
+2025-09-20 03:43:48,448 INFO  final-streaming-livekit-optimized [claude_agent.py:1436]: 🏁 Shutdown metrics: {'end_to_end': {'count': 0, 'avg': 0, 'p50': 0, 'p90': 0, 'p99': 0, 'max': 0}, 'transcript_to_llm': {'count': 0, 'avg': 0, 'p50': 0, 'p90': 0, 'p99': 0, 'max': 0}, 'llm_first_token': {'count': 0, 'avg': 0, 'p50': 0, 'p90': 0, 'p99': 0, 'max': 0}, 'llm_to_tts': {'count': 0, 'avg': 0, 'p50': 0, 'p90': 0, 'p99': 0, 'max': 0}, 'tts_generation': {'count': 0, 'avg': 0, 'p50': 0, 'p90': 0, 'p99': 0, 'max': 0}, 'tts_playback': {'count': 0, 'avg': 0, 'p50': 0, 'p90': 0, 'p99': 0, 'max': 0}, 'cache_hit_rate': 0.0, 'throughput': {'transcripts': 0, 'llm_chunks': 0, 'tts_requests': 0}}
+2025-09-20 03:43:56,933 INFO  final-streaming-livekit-optimized [claude_agent.py:1436]: 🏁 Shutdown metrics: {'end_to_end': {'count': 0, 'avg': 0, 'p50': 0, 'p90': 0, 'p99': 0, 'max': 0}, 'transcript_to_llm': {'count': 0, 'avg': 0, 'p50': 0, 'p90': 0, 'p99': 0, 'max': 0}, 'llm_first_token': {'count': 0, 'avg': 0, 'p50': 0, 'p90': 0, 'p99': 0, 'max': 0}, 'llm_to_tts': {'count': 0, 'avg': 0, 'p50': 0, 'p90': 0, 'p99': 0, 'max': 0}, 'tts_generation': {'count': 0, 'avg': 0, 'p50': 0, 'p90': 0, 'p99': 0, 'max': 0}, 'tts_playback': {'count': 0, 'avg': 0, 'p50': 0, 'p90': 0, 'p99': 0, 'max': 0}, 'cache_hit_rate': 0.0, 'throughput': {'transcripts': 0, 'llm_chunks': 0, 'tts_requests': 0}}
+2025-09-20 03:44:03,469 DEV   livekit.agents [watcher.py:84]: Watching /Users/deepaksingh/Desktop/April/backend
+2025-09-20 03:44:04,689 INFO  livekit.agents [worker.py:390]: starting worker
+2025-09-20 03:44:04,934 INFO  livekit.agents [worker.py:801]: registered worker
+2025-09-20 03:44:18,422 INFO  livekit.agents [worker.py:872]: received job request
+2025-09-20 03:44:18,475 INFO  livekit.agents [supervised_proc.py:167]: initializing process
+2025-09-20 03:44:19,659 INFO  livekit.agents [supervised_proc.py:184]: process initialized
+2025-09-20 03:44:19,662 INFO  final-streaming-livekit-optimized [claude_agent.py:1285]: 🚀 Starting Claude Streaming Agent
+2025-09-20 03:44:19,662 INFO  final-streaming-livekit-optimized [claude_agent.py:1285]: 🚀 Starting Claude Streaming Agent
+2025-09-20 03:44:19,670 ERROR final-streaming-livekit-optimized [claude_agent.py:1380]: Claude streaming entrypoint error: JobContext.connect() got an unexpected keyword argument 'close_on_disconnect'
+Traceback (most recent call last):
+  File "/Users/deepaksingh/Desktop/April/backend/claude_agent.py", line 1296, in claude_streaming_entrypoint
+    await ctx.connect(auto_subscribe=AutoSubscribe.SUBSCRIBE_ALL, close_on_disconnect=False)
+          ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: JobContext.connect() got an unexpected keyword argument 'close_on_disconnect'
+2025-09-20 03:44:19,670 ERROR final-streaming-livekit-optimized [claude_agent.py:1380]: Claude streaming entrypoint error: JobContext.connect() got an unexpected keyword argument 'close_on_disconnect'
+Traceback (most recent call last):
+  File "/Users/deepaksingh/Desktop/April/backend/claude_agent.py", line 1296, in claude_streaming_entrypoint
+    await ctx.connect(auto_subscribe=AutoSubscribe.SUBSCRIBE_ALL, close_on_disconnect=False)
+          ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: JobContext.connect() got an unexpected keyword argument 'close_on_disconnect'
+2025-09-20 03:44:19,672 INFO  final-streaming-livekit-optimized [claude_agent.py:1409]: 🏁 FINAL PERFORMANCE METRICS:
+2025-09-20 03:44:19,672 INFO  final-streaming-livekit-optimized [claude_agent.py:1411]:    📊 End-to-End: avg=0.000s, p90=0.000s, p99=0.000s
+2025-09-20 03:44:19,672 INFO  final-streaming-livekit-optimized [claude_agent.py:1409]: 🏁 FINAL PERFORMANCE METRICS:
+2025-09-20 03:44:19,673 INFO  final-streaming-livekit-optimized [claude_agent.py:1412]:    📝 Transcript->LLM: avg=0.000s, p90=0.000s
+2025-09-20 03:44:19,673 INFO  final-streaming-livekit-optimized [claude_agent.py:1413]:    🧠 LLM First Token: avg=0.000s, p90=0.000s
+2025-09-20 03:44:19,673 INFO  final-streaming-livekit-optimized [claude_agent.py:1414]:    💬 LLM->TTS: avg=0.000s, p90=0.000s
+2025-09-20 03:44:19,673 INFO  final-streaming-livekit-optimized [claude_agent.py:1415]:    🔊 TTS Generation: avg=0.000s, p90=0.000s
+2025-09-20 03:44:19,673 INFO  final-streaming-livekit-optimized [claude_agent.py:1416]:    🎵 TTS Playback: avg=0.000s, p90=0.000s
+2025-09-20 03:44:19,673 INFO  final-streaming-livekit-optimized [claude_agent.py:1417]:    💾 Cache Hit Rate: 0.0%
+2025-09-20 03:44:19,673 INFO  final-streaming-livekit-optimized [claude_agent.py:1418]:    📈 Throughput: 0 transcripts, 0 LLM chunks, 0 TTS requests
+2025-09-20 03:44:19,673 INFO  final-streaming-livekit-optimized [claude_agent.py:1419]: METRICS_JSON: {"end_to_end": {"count": 0, "avg": 0, "p50": 0, "p90": 0, "p99": 0, "max": 0}, "transcript_to_llm": {"count": 0, "avg": 0, "p50": 0, "p90": 0, "p99": 0, "max": 0}, "llm_first_token": {"count": 0, "avg": 0, "p50": 0, "p90": 0, "p99": 0, "max": 0}, "llm_to_tts": {"count": 0, "avg": 0, "p50": 0, "p90": 0, "p99": 0, "max": 0}, "tts_generation": {"count": 0, "avg": 0, "p50": 0, "p90": 0, "p99": 0, "max": 0}, "tts_playback": {"count": 0, "avg": 0, "p50": 0, "p90": 0, "p99": 0, "max": 0}, "cache_hit_rate": 0.0, "throughput": {"transcripts": 0, "llm_chunks": 0, "tts_requests": 0}}
+2025-09-20 03:44:19,673 WARNING livekit.agents [job_proc_lazy_main.py:270]: The job task completed without establishing a connection or performing a proper shutdown. Ensure that job_ctx.connect()/job_ctx.shutdown() is called and the job is correctly finalized.
+2025-09-20 03:44:19,672 INFO  final-streaming-livekit-optimized [claude_agent.py:1411]:    📊 End-to-End: avg=0.000s, p90=0.000s, p99=0.000s
+2025-09-20 03:44:19,673 INFO  final-streaming-livekit-optimized [claude_agent.py:1412]:    📝 Transcript->LLM: avg=0.000s, p90=0.000s
+2025-09-20 03:44:19,673 INFO  final-streaming-livekit-optimized [claude_agent.py:1413]:    🧠 LLM First Token: avg=0.000s, p90=0.000s
+2025-09-20 03:44:19,673 INFO  final-streaming-livekit-optimized [claude_agent.py:1414]:    💬 LLM->TTS: avg=0.000s, p90=0.000s
+2025-09-20 03:44:19,673 INFO  final-streaming-livekit-optimized [claude_agent.py:1415]:    🔊 TTS Generation: avg=0.000s, p90=0.000s
+2025-09-20 03:44:19,673 INFO  final-streaming-livekit-optimized [claude_agent.py:1416]:    🎵 TTS Playback: avg=0.000s, p90=0.000s
+2025-09-20 03:44:19,673 INFO  final-streaming-livekit-optimized [claude_agent.py:1417]:    💾 Cache Hit Rate: 0.0%
+2025-09-20 03:44:19,673 INFO  final-streaming-livekit-optimized [claude_agent.py:1418]:    📈 Throughput: 0 transcripts, 0 LLM chunks, 0 TTS requests
+2025-09-20 03:44:19,673 INFO  final-streaming-livekit-optimized [claude_agent.py:1419]: METRICS_JSON: {"end_to_end": {"count": 0, "avg": 0, "p50": 0, "p90": 0, "p99": 0, "max": 0}, "transcript_to_llm": {"count": 0, "avg": 0, "p50": 0, "p90": 0, "p99": 0, "max": 0}, "llm_first_token": {"count": 0, "avg": 0, "p50": 0, "p90": 0, "p99": 0, "max": 0}, "llm_to_tts": {"count": 0, "avg": 0, "p50": 0, "p90": 0, "p99": 0, "max": 0}, "tts_generation": {"count": 0, "avg": 0, "p50": 0, "p90": 0, "p99": 0, "max": 0}, "tts_playback": {"count": 0, "avg": 0, "p50": 0, "p90": 0, "p99": 0, "max": 0}, "cache_hit_rate": 0.0, "throughput": {"transcripts": 0, "llm_chunks": 0, "tts_requests": 0}}
+2025-09-20 03:44:19,673 WARNING livekit.agents [job_proc_lazy_main.py:270]: The job task completed without establishing a connection or performing a proper shutdown. Ensure that job_ctx.connect()/job_ctx.shutdown() is called and the job is correctly finalized.
+2025-09-20 03:47:10,203 INFO  livekit.agents [worker.py:576]: shutting down worker
+2025-09-20 03:47:10,249 INFO  livekit.agents [supervised_proc.py:318]: process exiting
+2025-09-20 03:47:13,775 INFO  final-streaming-livekit-optimized [claude_agent.py:1436]: 🏁 Shutdown metrics: {'end_to_end': {'count': 0, 'avg': 0, 'p50': 0, 'p90': 0, 'p99': 0, 'max': 0}, 'transcript_to_llm': {'count': 0, 'avg': 0, 'p50': 0, 'p90': 0, 'p99': 0, 'max': 0}, 'llm_first_token': {'count': 0, 'avg': 0, 'p50': 0, 'p90': 0, 'p99': 0, 'max': 0}, 'llm_to_tts': {'count': 0, 'avg': 0, 'p50': 0, 'p90': 0, 'p99': 0, 'max': 0}, 'tts_generation': {'count': 0, 'avg': 0, 'p50': 0, 'p90': 0, 'p99': 0, 'max': 0}, 'tts_playback': {'count': 0, 'avg': 0, 'p50': 0, 'p90': 0, 'p99': 0, 'max': 0}, 'cache_hit_rate': 0.0, 'throughput': {'transcripts': 0, 'llm_chunks': 0, 'tts_requests': 0}}
+2025-09-20 03:50:22,314 DEV   livekit.agents [watcher.py:84]: Watching /Users/deepaksingh/Desktop/April/backend
+2025-09-20 03:50:23,537 INFO  livekit.agents [worker.py:390]: starting worker
+2025-09-20 03:50:23,745 INFO  livekit.agents [worker.py:801]: registered worker
+2025-09-20 03:50:33,636 INFO  livekit.agents [worker.py:872]: received job request
+2025-09-20 03:50:33,710 INFO  livekit.agents [supervised_proc.py:167]: initializing process
+2025-09-20 03:50:35,706 INFO  livekit.agents [supervised_proc.py:184]: process initialized
+2025-09-20 03:50:35,710 INFO  final-streaming-livekit-optimized [claude_agent.py:1226]: Starting Enhanced IT Help Desk Agent with Complete Contact Collection
+2025-09-20 03:50:35,710 INFO  final-streaming-livekit-optimized [claude_agent.py:1226]: Starting Enhanced IT Help Desk Agent with Complete Contact Collection
+2025-09-20 03:50:35,732 INFO  livekit [_ffi_client.py:167]: livekit_ffi::server:139:livekit_ffi::server - initializing ffi server v0.12.33
+2025-09-20 03:50:35,732 INFO  livekit [_ffi_client.py:167]: livekit_ffi::cabi:36:livekit_ffi::cabi - initializing ffi server v0.12.33
+2025-09-20 03:50:35,750 INFO  livekit [_ffi_client.py:167]: livekit_api::signal_client::signal_stream:106:livekit_api::signal_client::signal_stream - connecting to wss://miniapril-tgvbgyrb.livekit.cloud/rtc?sdk=python&protocol=16&auto_subscribe=1&adaptive_stream=0&version=1.0.13&access_token=...
+2025-09-20 03:50:37,026 INFO  final-streaming-livekit-optimized [claude_agent.py:1237]: Participant connected
+2025-09-20 03:50:37,027 INFO  final-streaming-livekit-optimized [claude_agent.py:1240]: Creating Deepgram STT...
+2025-09-20 03:50:37,027 INFO  final-streaming-livekit-optimized [claude_agent.py:1248]: Deepgram STT instantiated
+2025-09-20 03:50:37,026 INFO  final-streaming-livekit-optimized [claude_agent.py:1237]: Participant connected
+2025-09-20 03:50:37,027 INFO  final-streaming-livekit-optimized [claude_agent.py:1240]: Creating Deepgram STT...
+2025-09-20 03:50:37,027 INFO  final-streaming-livekit-optimized [claude_agent.py:1248]: Deepgram STT instantiated
+2025-09-20 03:50:37,215 INFO  final-streaming-livekit-optimized [claude_agent.py:500]: 🔌 Setting up event-based transcript streaming...
+2025-09-20 03:50:37,215 INFO  final-streaming-livekit-optimized [claude_agent.py:535]: ✅ Event handler registered for 'user_input_transcribed'
+2025-09-20 03:50:37,216 INFO  final-streaming-livekit-optimized [claude_agent.py:1270]: Transcript streaming consumer started
+2025-09-20 03:50:37,215 INFO  final-streaming-livekit-optimized [claude_agent.py:500]: 🔌 Setting up event-based transcript streaming...
+2025-09-20 03:50:37,215 INFO  final-streaming-livekit-optimized [claude_agent.py:535]: ✅ Event handler registered for 'user_input_transcribed'
+2025-09-20 03:50:37,216 INFO  final-streaming-livekit-optimized [claude_agent.py:1270]: Transcript streaming consumer started
+2025-09-20 03:50:37,230 INFO  final-streaming-livekit-optimized [claude_agent.py:1191]: 🎯 Starting optimized transcript stream consumer
+2025-09-20 03:50:37,230 INFO  final-streaming-livekit-optimized [claude_agent.py:1191]: 🎯 Starting optimized transcript stream consumer
+2025-09-20 03:50:37,286 INFO  final-streaming-livekit-optimized [claude_agent.py:1329]: Enhanced session started successfully
+2025-09-20 03:50:37,286 INFO  final-streaming-livekit-optimized [claude_agent.py:1329]: Enhanced session started successfully
+2025-09-20 03:50:37,303 INFO  final-streaming-livekit-optimized [claude_agent.py:97]: Created optimized httpx.AsyncClient (http2=True)
+2025-09-20 03:50:37,303 INFO  final-streaming-livekit-optimized [claude_agent.py:97]: Created optimized httpx.AsyncClient (http2=True)
+2025-09-20 03:50:38,186 INFO  httpx [_client.py:1740]: HTTP Request: GET https://api.openai.com/v1/ "HTTP/2 404 Not Found"
+2025-09-20 03:50:38,266 INFO  httpx [_client.py:1740]: HTTP Request: GET https://api.openai.com/v1/ "HTTP/1.1 404 Not Found"
+2025-09-20 03:50:40,041 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/2 200 OK"
+2025-09-20 03:50:40,242 INFO  final-streaming-livekit-optimized [claude_agent.py:218]: 🔊 TTS cached: 2.955s
+2025-09-20 03:50:40,242 INFO  final-streaming-livekit-optimized [claude_agent.py:239]: 🎵 Playing: 'Welcome to IT Help Desk. May I have your name and email address?'
+2025-09-20 03:50:40,242 INFO  final-streaming-livekit-optimized [claude_agent.py:218]: 🔊 TTS cached: 2.955s
+2025-09-20 03:50:40,242 INFO  final-streaming-livekit-optimized [claude_agent.py:239]: 🎵 Playing: 'Welcome to IT Help Desk. May I have your name and email address?'
+2025-09-20 03:50:42,261 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-09-20 03:50:44,242 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-09-20 03:50:46,292 INFO  final-streaming-livekit-optimized [claude_agent.py:1340]: Enhanced greeting completed
+2025-09-20 03:50:46,292 INFO  final-streaming-livekit-optimized [claude_agent.py:1340]: Enhanced greeting completed
+2025-09-20 03:50:48,046 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'Yeah....' (5 chars)
+2025-09-20 03:50:48,046 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'Yeah....' (5 chars)
+2025-09-20 03:50:49,049 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'Yes. My name...' (12 chars)
+2025-09-20 03:50:49,049 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'Yes. My name...' (12 chars)
+2025-09-20 03:50:50,050 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'Yes. My name is Deepak...' (22 chars)
+2025-09-20 03:50:50,050 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'Yes. My name is Deepak...' (22 chars)
+2025-09-20 03:50:50,956 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (final): 'Yes. My name is Deepak Singh....' (29 chars)
+2025-09-20 03:50:50,956 INFO  final-streaming-livekit-optimized [claude_agent.py:514]: 📤 Final transcript queued for streaming: 'Yes. My name is Deepak Singh....'
+2025-09-20 03:50:50,956 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (final): 'Yes. My name is Deepak Singh....' (29 chars)
+2025-09-20 03:50:50,956 INFO  final-streaming-livekit-optimized [claude_agent.py:514]: 📤 Final transcript queued for streaming: 'Yes. My name is Deepak Singh....'
+2025-09-20 03:50:50,958 INFO  final-streaming-livekit-optimized [claude_agent.py:176]: 🧠 LLM started: transcript->LLM latency 1.909s
+2025-09-20 03:50:50,958 INFO  final-streaming-livekit-optimized [claude_agent.py:179]: 🧠 LLM processing: 'Yes. My name is Deepak Singh....'
+2025-09-20 03:50:50,958 INFO  final-streaming-livekit-optimized [claude_agent.py:176]: 🧠 LLM started: transcript->LLM latency 1.909s
+2025-09-20 03:50:50,958 INFO  final-streaming-livekit-optimized [claude_agent.py:179]: 🧠 LLM processing: 'Yes. My name is Deepak Singh....'
+2025-09-20 03:50:51,701 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (final): 'And...' (3 chars)
+2025-09-20 03:50:51,701 INFO  final-streaming-livekit-optimized [claude_agent.py:514]: 📤 Final transcript queued for streaming: 'And...'
+2025-09-20 03:50:51,701 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (final): 'And...' (3 chars)
+2025-09-20 03:50:51,701 INFO  final-streaming-livekit-optimized [claude_agent.py:514]: 📤 Final transcript queued for streaming: 'And...'
+2025-09-20 03:50:51,753 INFO  final-streaming-livekit-optimized [claude_agent.py:176]: 🧠 LLM started: transcript->LLM latency 1.703s
+2025-09-20 03:50:51,753 INFO  final-streaming-livekit-optimized [claude_agent.py:179]: 🧠 LLM processing: 'And...'
+2025-09-20 03:50:51,753 INFO  final-streaming-livekit-optimized [claude_agent.py:176]: 🧠 LLM started: transcript->LLM latency 1.703s
+2025-09-20 03:50:51,753 INFO  final-streaming-livekit-optimized [claude_agent.py:179]: 🧠 LLM processing: 'And...'
+2025-09-20 03:50:52,649 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'email ID is...' (11 chars)
+2025-09-20 03:50:52,649 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'email ID is...' (11 chars)
+2025-09-20 03:50:52,975 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-20 03:50:53,053 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (final): 'email ID is...' (11 chars)
+2025-09-20 03:50:53,053 INFO  final-streaming-livekit-optimized [claude_agent.py:514]: 📤 Final transcript queued for streaming: 'email ID is...'
+2025-09-20 03:50:53,053 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (final): 'email ID is...' (11 chars)
+2025-09-20 03:50:53,053 INFO  final-streaming-livekit-optimized [claude_agent.py:514]: 📤 Final transcript queued for streaming: 'email ID is...'
+2025-09-20 03:50:53,054 INFO  final-streaming-livekit-optimized [claude_agent.py:176]: 🧠 LLM started: transcript->LLM latency 0.406s
+2025-09-20 03:50:53,055 INFO  final-streaming-livekit-optimized [claude_agent.py:179]: 🧠 LLM processing: 'email ID is...'
+2025-09-20 03:50:53,054 INFO  final-streaming-livekit-optimized [claude_agent.py:176]: 🧠 LLM started: transcript->LLM latency 0.406s
+2025-09-20 03:50:53,055 INFO  final-streaming-livekit-optimized [claude_agent.py:179]: 🧠 LLM processing: 'email ID is...'
+2025-09-20 03:50:54,000 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'Deepak...' (6 chars)
+2025-09-20 03:50:54,000 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'Deepak...' (6 chars)
+2025-09-20 03:50:54,486 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-20 03:50:55,007 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'deepak nine six one...' (19 chars)
+2025-09-20 03:50:55,007 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'deepak nine six one...' (19 chars)
+2025-09-20 03:50:56,006 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'deepak nine six one five three at...' (33 chars)
+2025-09-20 03:50:56,006 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'deepak nine six one five three at...' (33 chars)
+2025-09-20 03:50:56,872 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-09-20 03:50:57,006 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'deepak nine six one five three at g mail...' (40 chars)
+2025-09-20 03:50:57,006 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'deepak nine six one five three at g mail...' (40 chars)
+2025-09-20 03:50:57,715 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (final): 'deepak96153@gmail.com....' (22 chars)
+2025-09-20 03:50:57,715 INFO  final-streaming-livekit-optimized [claude_agent.py:514]: 📤 Final transcript queued for streaming: 'deepak96153@gmail.com....'
+2025-09-20 03:50:57,715 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (final): 'deepak96153@gmail.com....' (22 chars)
+2025-09-20 03:50:57,715 INFO  final-streaming-livekit-optimized [claude_agent.py:514]: 📤 Final transcript queued for streaming: 'deepak96153@gmail.com....'
+2025-09-20 03:50:57,716 INFO  final-streaming-livekit-optimized [claude_agent.py:176]: 🧠 LLM started: transcript->LLM latency 4.663s
+2025-09-20 03:50:57,716 INFO  final-streaming-livekit-optimized [claude_agent.py:179]: 🧠 LLM processing: 'deepak96153@gmail.com....'
+2025-09-20 03:50:57,716 INFO  final-streaming-livekit-optimized [claude_agent.py:176]: 🧠 LLM started: transcript->LLM latency 4.663s
+2025-09-20 03:50:57,716 INFO  final-streaming-livekit-optimized [claude_agent.py:179]: 🧠 LLM processing: 'deepak96153@gmail.com....'
+2025-09-20 03:50:59,522 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-20 03:51:00,993 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-20 03:51:03,179 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-09-20 03:51:05,723 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-09-20 03:51:07,731 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-09-20 03:51:11,805 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'It is nine...' (10 chars)
+2025-09-20 03:51:11,805 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'It is nine...' (10 chars)
+2025-09-20 03:51:12,864 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'It is nine seven one three...' (26 chars)
+2025-09-20 03:51:12,864 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'It is nine seven one three...' (26 chars)
+2025-09-20 03:51:12,917 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (final): 'It is nine seven one three....' (27 chars)
+2025-09-20 03:51:12,918 INFO  final-streaming-livekit-optimized [claude_agent.py:514]: 📤 Final transcript queued for streaming: 'It is nine seven one three....'
+2025-09-20 03:51:12,917 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (final): 'It is nine seven one three....' (27 chars)
+2025-09-20 03:51:12,918 INFO  final-streaming-livekit-optimized [claude_agent.py:514]: 📤 Final transcript queued for streaming: 'It is nine seven one three....'
+2025-09-20 03:51:12,958 INFO  final-streaming-livekit-optimized [claude_agent.py:176]: 🧠 LLM started: transcript->LLM latency 1.153s
+2025-09-20 03:51:12,958 INFO  final-streaming-livekit-optimized [claude_agent.py:179]: 🧠 LLM processing: 'It is nine seven one three....'
+2025-09-20 03:51:12,958 INFO  final-streaming-livekit-optimized [claude_agent.py:176]: 🧠 LLM started: transcript->LLM latency 1.153s
+2025-09-20 03:51:12,958 INFO  final-streaming-livekit-optimized [claude_agent.py:179]: 🧠 LLM processing: 'It is nine seven one three....'
+2025-09-20 03:51:13,932 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'Two nine three...' (14 chars)
+2025-09-20 03:51:13,932 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'Two nine three...' (14 chars)
+2025-09-20 03:51:14,460 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-20 03:51:14,916 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (final): 'Two nine three zero one two....' (28 chars)
+2025-09-20 03:51:14,918 INFO  final-streaming-livekit-optimized [claude_agent.py:514]: 📤 Final transcript queued for streaming: 'Two nine three zero one two....'
+2025-09-20 03:51:14,916 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (final): 'Two nine three zero one two....' (28 chars)
+2025-09-20 03:51:14,918 INFO  final-streaming-livekit-optimized [claude_agent.py:514]: 📤 Final transcript queued for streaming: 'Two nine three zero one two....'
+2025-09-20 03:51:14,920 INFO  final-streaming-livekit-optimized [claude_agent.py:176]: 🧠 LLM started: transcript->LLM latency 0.988s
+2025-09-20 03:51:14,920 INFO  final-streaming-livekit-optimized [claude_agent.py:179]: 🧠 LLM processing: 'Two nine three zero one two....'
+2025-09-20 03:51:14,920 INFO  final-streaming-livekit-optimized [claude_agent.py:176]: 🧠 LLM started: transcript->LLM latency 0.988s
+2025-09-20 03:51:14,920 INFO  final-streaming-livekit-optimized [claude_agent.py:179]: 🧠 LLM processing: 'Two nine three zero one two....'
+2025-09-20 03:51:16,742 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-20 03:51:18,486 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-20 03:51:20,724 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-09-20 03:51:22,222 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-09-20 03:51:29,450 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'I...' (1 chars)
+2025-09-20 03:51:29,450 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'I...' (1 chars)
+2025-09-20 03:51:30,453 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'Uh, I am having...' (15 chars)
+2025-09-20 03:51:30,453 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'Uh, I am having...' (15 chars)
+2025-09-20 03:51:31,357 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (final): 'I am having printer issue....' (26 chars)
+2025-09-20 03:51:31,357 INFO  final-streaming-livekit-optimized [claude_agent.py:514]: 📤 Final transcript queued for streaming: 'I am having printer issue....'
+2025-09-20 03:51:31,357 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (final): 'I am having printer issue....' (26 chars)
+2025-09-20 03:51:31,357 INFO  final-streaming-livekit-optimized [claude_agent.py:514]: 📤 Final transcript queued for streaming: 'I am having printer issue....'
+2025-09-20 03:51:31,359 INFO  final-streaming-livekit-optimized [claude_agent.py:176]: 🧠 LLM started: transcript->LLM latency 0.906s
+2025-09-20 03:51:31,359 INFO  final-streaming-livekit-optimized [claude_agent.py:179]: 🧠 LLM processing: 'I am having printer issue....'
+2025-09-20 03:51:31,359 INFO  final-streaming-livekit-optimized [claude_agent.py:176]: 🧠 LLM started: transcript->LLM latency 0.906s
+2025-09-20 03:51:31,359 INFO  final-streaming-livekit-optimized [claude_agent.py:179]: 🧠 LLM processing: 'I am having printer issue....'
+2025-09-20 03:51:32,577 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-20 03:51:33,673 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-20 03:51:34,860 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-09-20 03:51:37,624 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-09-20 03:51:42,373 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'Yeah....' (5 chars)
+2025-09-20 03:51:42,373 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'Yeah....' (5 chars)
+2025-09-20 03:51:43,354 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (final): 'Yes, please....' (12 chars)
+2025-09-20 03:51:43,354 INFO  final-streaming-livekit-optimized [claude_agent.py:514]: 📤 Final transcript queued for streaming: 'Yes, please....'
+2025-09-20 03:51:43,354 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (final): 'Yes, please....' (12 chars)
+2025-09-20 03:51:43,354 INFO  final-streaming-livekit-optimized [claude_agent.py:514]: 📤 Final transcript queued for streaming: 'Yes, please....'
+2025-09-20 03:51:43,356 INFO  final-streaming-livekit-optimized [claude_agent.py:176]: 🧠 LLM started: transcript->LLM latency 0.002s
+2025-09-20 03:51:43,356 INFO  final-streaming-livekit-optimized [claude_agent.py:179]: 🧠 LLM processing: 'Yes, please....'
+2025-09-20 03:51:43,356 INFO  final-streaming-livekit-optimized [claude_agent.py:176]: 🧠 LLM started: transcript->LLM latency 0.002s
+2025-09-20 03:51:43,356 INFO  final-streaming-livekit-optimized [claude_agent.py:179]: 🧠 LLM processing: 'Yes, please....'
+2025-09-20 03:51:44,935 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-20 03:51:45,437 INFO  final-streaming-livekit-optimized [claude_agent.py:1352]: Ticket finalized flag set - ending session
+2025-09-20 03:51:45,437 INFO  final-streaming-livekit-optimized [claude_agent.py:1352]: Ticket finalized flag set - ending session
+2025-09-20 03:51:45,439 INFO  final-streaming-livekit-optimized [claude_agent.py:218]: 🔊 TTS cached: 0.002s
+2025-09-20 03:51:45,439 INFO  final-streaming-livekit-optimized [claude_agent.py:218]: 🔊 TTS cached: 0.002s
+2025-09-20 03:51:45,440 INFO  final-streaming-livekit-optimized [claude_agent.py:236]: ⚡ END-TO-END: 50.433s (Transcript->Audio)
+2025-09-20 03:51:45,440 INFO  final-streaming-livekit-optimized [claude_agent.py:239]: 🎵 Playing: 'Your ticket has been generated and emailed. Thank you — goodbye.'
+2025-09-20 03:51:45,440 INFO  final-streaming-livekit-optimized [claude_agent.py:236]: ⚡ END-TO-END: 50.433s (Transcript->Audio)
+2025-09-20 03:51:45,440 INFO  final-streaming-livekit-optimized [claude_agent.py:239]: 🎵 Playing: 'Your ticket has been generated and emailed. Thank you — goodbye.'
+2025-09-20 03:51:46,171 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-20 03:51:48,332 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-09-20 03:51:50,248 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-09-20 03:51:57,883 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-09-20 03:51:58,603 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'Thank you....' (10 chars)
+2025-09-20 03:51:58,603 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'Thank you....' (10 chars)
+2025-09-20 03:51:58,669 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (final): 'Thank you....' (10 chars)
+2025-09-20 03:51:58,670 INFO  final-streaming-livekit-optimized [claude_agent.py:514]: 📤 Final transcript queued for streaming: 'Thank you....'
+2025-09-20 03:51:58,669 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (final): 'Thank you....' (10 chars)
+2025-09-20 03:51:58,670 INFO  final-streaming-livekit-optimized [claude_agent.py:514]: 📤 Final transcript queued for streaming: 'Thank you....'
+2025-09-20 03:51:58,672 INFO  final-streaming-livekit-optimized [claude_agent.py:176]: 🧠 LLM started: transcript->LLM latency 0.068s
+2025-09-20 03:51:58,672 INFO  final-streaming-livekit-optimized [claude_agent.py:179]: 🧠 LLM processing: 'Thank you....'
+2025-09-20 03:51:58,672 INFO  final-streaming-livekit-optimized [claude_agent.py:176]: 🧠 LLM started: transcript->LLM latency 0.068s
+2025-09-20 03:51:58,672 INFO  final-streaming-livekit-optimized [claude_agent.py:179]: 🧠 LLM processing: 'Thank you....'
+2025-09-20 03:51:58,687 WARNING livekit.agents [synchronizer.py:238]: _SegmentSynchronizerImpl.resume called after close
+2025-09-20 03:51:58,687 WARNING livekit.agents [synchronizer.py:238]: _SegmentSynchronizerImpl.resume called after close
+2025-09-20 03:51:58,687 INFO  final-streaming-livekit-optimized [claude_agent.py:1215]: transcript_stream_consumer cancelled
+2025-09-20 03:51:58,687 INFO  final-streaming-livekit-optimized [claude_agent.py:1215]: transcript_stream_consumer cancelled
+2025-09-20 03:51:58,746 INFO  livekit.agents [supervised_proc.py:318]: process exiting
+2025-09-20 03:51:58,754 WARNING livekit.agents [agent_activity.py:1232]: skipping user input, speech scheduling is paused
+2025-09-20 03:51:58,754 WARNING livekit.agents [agent_activity.py:1232]: skipping user input, speech scheduling is paused
+2025-09-20 03:51:58,760 INFO  final-streaming-livekit-optimized [claude_agent.py:1422]: 🏁 FINAL PERFORMANCE METRICS:
+2025-09-20 03:51:58,760 INFO  final-streaming-livekit-optimized [claude_agent.py:1424]:    📊 End-to-End: avg=50.433s, p90=50.433s, p99=50.433s
+2025-09-20 03:51:58,761 INFO  final-streaming-livekit-optimized [claude_agent.py:1425]:    📝 Transcript->LLM: avg=1.311s, p90=2.460s
+2025-09-20 03:51:58,761 INFO  final-streaming-livekit-optimized [claude_agent.py:1426]:    🧠 LLM First Token: avg=0.000s, p90=0.000s
+2025-09-20 03:51:58,761 INFO  final-streaming-livekit-optimized [claude_agent.py:1427]:    💬 LLM->TTS: avg=0.000s, p90=0.000s
+2025-09-20 03:51:58,760 INFO  final-streaming-livekit-optimized [claude_agent.py:1422]: 🏁 FINAL PERFORMANCE METRICS:
+2025-09-20 03:51:58,761 INFO  final-streaming-livekit-optimized [claude_agent.py:1428]:    🔊 TTS Generation: avg=1.478s, p90=2.660s
+2025-09-20 03:51:58,760 INFO  final-streaming-livekit-optimized [claude_agent.py:1424]:    📊 End-to-End: avg=50.433s, p90=50.433s, p99=50.433s
+2025-09-20 03:51:58,761 INFO  final-streaming-livekit-optimized [claude_agent.py:1425]:    📝 Transcript->LLM: avg=1.311s, p90=2.460s
+2025-09-20 03:51:58,761 INFO  final-streaming-livekit-optimized [claude_agent.py:1426]:    🧠 LLM First Token: avg=0.000s, p90=0.000s
+2025-09-20 03:51:58,761 INFO  final-streaming-livekit-optimized [claude_agent.py:1429]:    🎵 TTS Playback: avg=0.000s, p90=0.000s
+2025-09-20 03:51:58,761 INFO  final-streaming-livekit-optimized [claude_agent.py:1430]:    💾 Cache Hit Rate: 100.0%
+2025-09-20 03:51:58,761 INFO  final-streaming-livekit-optimized [claude_agent.py:1427]:    💬 LLM->TTS: avg=0.000s, p90=0.000s
+2025-09-20 03:51:58,761 INFO  final-streaming-livekit-optimized [claude_agent.py:1431]:    📈 Throughput: 24 transcripts, 0 LLM chunks, 2 TTS requests
+2025-09-20 03:51:58,762 INFO  final-streaming-livekit-optimized [claude_agent.py:1434]: METRICS_JSON: {"end_to_end": {"count": 1, "avg": 50.432868242263794, "p50": 50.432868242263794, "p90": 50.432868242263794, "p99": 50.432868242263794, "max": 50.432868242263794}, "transcript_to_llm": {"count": 9, "avg": 1.310820844438341, "p50": 0.9879648685455322, "p90": 2.4596960067749025, "p99": 4.443023319244384, "max": 4.663393020629883}, "llm_first_token": {"count": 0, "avg": 0, "p50": 0, "p90": 0, "p99": 0, "max": 0}, "llm_to_tts": {"count": 0, "avg": 0, "p50": 0, "p90": 0, "p99": 0, "max": 0}, "tts_generation": {"count": 2, "avg": 1.4783724546432495, "p50": 1.4783724546432495, "p90": 2.659869742393494, "p99": 2.9257066321372984, "max": 2.9552440643310547}, "tts_playback": {"count": 0, "avg": 0, "p50": 0, "p90": 0, "p99": 0, "max": 0}, "cache_hit_rate": 1.0, "throughput": {"transcripts": 24, "llm_chunks": 0, "tts_requests": 2}}
+2025-09-20 03:51:58,761 INFO  final-streaming-livekit-optimized [claude_agent.py:1428]:    🔊 TTS Generation: avg=1.478s, p90=2.660s
+2025-09-20 03:51:58,761 INFO  final-streaming-livekit-optimized [claude_agent.py:1429]:    🎵 TTS Playback: avg=0.000s, p90=0.000s
+2025-09-20 03:51:58,761 INFO  final-streaming-livekit-optimized [claude_agent.py:1430]:    💾 Cache Hit Rate: 100.0%
+2025-09-20 03:51:58,761 INFO  final-streaming-livekit-optimized [claude_agent.py:1431]:    📈 Throughput: 24 transcripts, 0 LLM chunks, 2 TTS requests
+2025-09-20 03:51:58,762 INFO  final-streaming-livekit-optimized [claude_agent.py:1434]: METRICS_JSON: {"end_to_end": {"count": 1, "avg": 50.432868242263794, "p50": 50.432868242263794, "p90": 50.432868242263794, "p99": 50.432868242263794, "max": 50.432868242263794}, "transcript_to_llm": {"count": 9, "avg": 1.310820844438341, "p50": 0.9879648685455322, "p90": 2.4596960067749025, "p99": 4.443023319244384, "max": 4.663393020629883}, "llm_first_token": {"count": 0, "avg": 0, "p50": 0, "p90": 0, "p99": 0, "max": 0}, "llm_to_tts": {"count": 0, "avg": 0, "p50": 0, "p90": 0, "p99": 0, "max": 0}, "tts_generation": {"count": 2, "avg": 1.4783724546432495, "p50": 1.4783724546432495, "p90": 2.659869742393494, "p99": 2.9257066321372984, "max": 2.9552440643310547}, "tts_playback": {"count": 0, "avg": 0, "p50": 0, "p90": 0, "p99": 0, "max": 0}, "cache_hit_rate": 1.0, "throughput": {"transcripts": 24, "llm_chunks": 0, "tts_requests": 2}}
+2025-09-20 03:52:42,132 INFO  livekit.agents [worker.py:872]: received job request
+2025-09-20 03:52:42,184 INFO  livekit.agents [supervised_proc.py:167]: initializing process
+2025-09-20 03:52:45,063 INFO  livekit.agents [supervised_proc.py:184]: process initialized
+2025-09-20 03:52:45,069 INFO  final-streaming-livekit-optimized [claude_agent.py:1226]: Starting Enhanced IT Help Desk Agent with Complete Contact Collection
+2025-09-20 03:52:45,069 INFO  final-streaming-livekit-optimized [claude_agent.py:1226]: Starting Enhanced IT Help Desk Agent with Complete Contact Collection
+2025-09-20 03:52:45,084 INFO  livekit [_ffi_client.py:167]: livekit_ffi::server:139:livekit_ffi::server - initializing ffi server v0.12.33
+2025-09-20 03:52:45,085 INFO  livekit [_ffi_client.py:167]: livekit_ffi::cabi:36:livekit_ffi::cabi - initializing ffi server v0.12.33
+2025-09-20 03:52:45,092 INFO  livekit [_ffi_client.py:167]: livekit_api::signal_client::signal_stream:106:livekit_api::signal_client::signal_stream - connecting to wss://miniapril-tgvbgyrb.livekit.cloud/rtc?sdk=python&protocol=16&auto_subscribe=1&adaptive_stream=0&version=1.0.13&access_token=...
+2025-09-20 03:52:46,378 INFO  final-streaming-livekit-optimized [claude_agent.py:1237]: Participant connected
+2025-09-20 03:52:46,378 INFO  final-streaming-livekit-optimized [claude_agent.py:1240]: Creating Deepgram STT...
+2025-09-20 03:52:46,379 INFO  final-streaming-livekit-optimized [claude_agent.py:1248]: Deepgram STT instantiated
+2025-09-20 03:52:46,378 INFO  final-streaming-livekit-optimized [claude_agent.py:1237]: Participant connected
+2025-09-20 03:52:46,378 INFO  final-streaming-livekit-optimized [claude_agent.py:1240]: Creating Deepgram STT...
+2025-09-20 03:52:46,379 INFO  final-streaming-livekit-optimized [claude_agent.py:1248]: Deepgram STT instantiated
+2025-09-20 03:52:46,510 INFO  final-streaming-livekit-optimized [claude_agent.py:500]: 🔌 Setting up event-based transcript streaming...
+2025-09-20 03:52:46,510 INFO  final-streaming-livekit-optimized [claude_agent.py:535]: ✅ Event handler registered for 'user_input_transcribed'
+2025-09-20 03:52:46,511 INFO  final-streaming-livekit-optimized [claude_agent.py:1270]: Transcript streaming consumer started
+2025-09-20 03:52:46,510 INFO  final-streaming-livekit-optimized [claude_agent.py:500]: 🔌 Setting up event-based transcript streaming...
+2025-09-20 03:52:46,510 INFO  final-streaming-livekit-optimized [claude_agent.py:535]: ✅ Event handler registered for 'user_input_transcribed'
+2025-09-20 03:52:46,511 INFO  final-streaming-livekit-optimized [claude_agent.py:1270]: Transcript streaming consumer started
+2025-09-20 03:52:46,523 INFO  final-streaming-livekit-optimized [claude_agent.py:1191]: 🎯 Starting optimized transcript stream consumer
+2025-09-20 03:52:46,523 INFO  final-streaming-livekit-optimized [claude_agent.py:1191]: 🎯 Starting optimized transcript stream consumer
+2025-09-20 03:52:46,549 INFO  final-streaming-livekit-optimized [claude_agent.py:1329]: Enhanced session started successfully
+2025-09-20 03:52:46,549 INFO  final-streaming-livekit-optimized [claude_agent.py:1329]: Enhanced session started successfully
+2025-09-20 03:52:46,554 INFO  final-streaming-livekit-optimized [claude_agent.py:218]: 🔊 TTS cached: 0.003s
+2025-09-20 03:52:46,554 INFO  final-streaming-livekit-optimized [claude_agent.py:218]: 🔊 TTS cached: 0.003s
+2025-09-20 03:52:46,554 INFO  final-streaming-livekit-optimized [claude_agent.py:239]: 🎵 Playing: 'Welcome to IT Help Desk. May I have your name and email address?'
+2025-09-20 03:52:46,554 INFO  final-streaming-livekit-optimized [claude_agent.py:239]: 🎵 Playing: 'Welcome to IT Help Desk. May I have your name and email address?'
+2025-09-20 03:52:47,661 INFO  httpx [_client.py:1740]: HTTP Request: GET https://api.openai.com/v1/ "HTTP/1.1 404 Not Found"
+2025-09-20 03:52:48,568 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-09-20 03:52:50,305 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-09-20 03:52:52,050 INFO  final-streaming-livekit-optimized [claude_agent.py:1340]: Enhanced greeting completed
+2025-09-20 03:52:52,050 INFO  final-streaming-livekit-optimized [claude_agent.py:1340]: Enhanced greeting completed
+2025-09-20 03:52:55,278 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'Yes. My name...' (12 chars)
+2025-09-20 03:52:55,278 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'Yes. My name...' (12 chars)
+2025-09-20 03:52:56,070 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'Yes. My name is Deepak, and...' (27 chars)
+2025-09-20 03:52:56,070 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'Yes. My name is Deepak, and...' (27 chars)
+2025-09-20 03:52:56,881 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'Yes. My name is Deepak, and my email address...' (44 chars)
+2025-09-20 03:52:56,881 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'Yes. My name is Deepak, and my email address...' (44 chars)
+2025-09-20 03:52:58,482 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'Yes. My name is Deepak, and my email address is de...' (78 chars)
+2025-09-20 03:52:58,482 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'Yes. My name is Deepak, and my email address is de...' (78 chars)
+2025-09-20 03:52:58,876 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (final): 'Yes. My name is Deepak, and my email address is de...' (78 chars)
+2025-09-20 03:52:58,876 INFO  final-streaming-livekit-optimized [claude_agent.py:514]: 📤 Final transcript queued for streaming: 'Yes. My name is Deepak, and my email address is de...'
+2025-09-20 03:52:58,876 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (final): 'Yes. My name is Deepak, and my email address is de...' (78 chars)
+2025-09-20 03:52:58,877 INFO  final-streaming-livekit-optimized [claude_agent.py:176]: 🧠 LLM started: transcript->LLM latency 3.599s
+2025-09-20 03:52:58,876 INFO  final-streaming-livekit-optimized [claude_agent.py:514]: 📤 Final transcript queued for streaming: 'Yes. My name is Deepak, and my email address is de...'
+2025-09-20 03:52:58,877 INFO  final-streaming-livekit-optimized [claude_agent.py:179]: 🧠 LLM processing: 'Yes. My name is Deepak, and my email address is de...'
+2025-09-20 03:52:58,877 INFO  final-streaming-livekit-optimized [claude_agent.py:176]: 🧠 LLM started: transcript->LLM latency 3.599s
+2025-09-20 03:52:58,877 INFO  final-streaming-livekit-optimized [claude_agent.py:179]: 🧠 LLM processing: 'Yes. My name is Deepak, and my email address is de...'
+2025-09-20 03:53:00,260 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'at the rate g...' (13 chars)
+2025-09-20 03:53:00,260 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'at the rate g...' (13 chars)
+2025-09-20 03:53:00,285 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-20 03:53:00,768 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'at g mail dot com....' (18 chars)
+2025-09-20 03:53:00,768 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'at g mail dot com....' (18 chars)
+2025-09-20 03:53:00,914 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (final): 'at the rate g mail dot com....' (27 chars)
+2025-09-20 03:53:00,914 INFO  final-streaming-livekit-optimized [claude_agent.py:514]: 📤 Final transcript queued for streaming: 'at the rate g mail dot com....'
+2025-09-20 03:53:00,914 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (final): 'at the rate g mail dot com....' (27 chars)
+2025-09-20 03:53:00,914 INFO  final-streaming-livekit-optimized [claude_agent.py:514]: 📤 Final transcript queued for streaming: 'at the rate g mail dot com....'
+2025-09-20 03:53:00,915 INFO  final-streaming-livekit-optimized [claude_agent.py:176]: 🧠 LLM started: transcript->LLM latency 0.655s
+2025-09-20 03:53:00,915 INFO  final-streaming-livekit-optimized [claude_agent.py:179]: 🧠 LLM processing: 'at the rate g mail dot com....'
+2025-09-20 03:53:00,915 INFO  final-streaming-livekit-optimized [claude_agent.py:176]: 🧠 LLM started: transcript->LLM latency 0.655s
+2025-09-20 03:53:00,915 INFO  final-streaming-livekit-optimized [claude_agent.py:179]: 🧠 LLM processing: 'at the rate g mail dot com....'
+2025-09-20 03:53:02,289 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-20 03:53:03,583 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-20 03:53:05,387 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-09-20 03:53:07,777 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-09-20 03:53:11,902 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'My...' (2 chars)
+2025-09-20 03:53:11,902 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'My...' (2 chars)
+2025-09-20 03:53:13,065 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'My phone number is...' (18 chars)
+2025-09-20 03:53:13,065 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'My phone number is...' (18 chars)
+2025-09-20 03:53:13,418 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (final): 'My phone number is...' (18 chars)
+2025-09-20 03:53:13,419 INFO  final-streaming-livekit-optimized [claude_agent.py:514]: 📤 Final transcript queued for streaming: 'My phone number is...'
+2025-09-20 03:53:13,418 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (final): 'My phone number is...' (18 chars)
+2025-09-20 03:53:13,419 INFO  final-streaming-livekit-optimized [claude_agent.py:514]: 📤 Final transcript queued for streaming: 'My phone number is...'
+2025-09-20 03:53:13,421 INFO  final-streaming-livekit-optimized [claude_agent.py:176]: 🧠 LLM started: transcript->LLM latency 12.653s
+2025-09-20 03:53:13,421 INFO  final-streaming-livekit-optimized [claude_agent.py:179]: 🧠 LLM processing: 'My phone number is...'
+2025-09-20 03:53:13,421 INFO  final-streaming-livekit-optimized [claude_agent.py:176]: 🧠 LLM started: transcript->LLM latency 12.653s
+2025-09-20 03:53:13,421 INFO  final-streaming-livekit-optimized [claude_agent.py:179]: 🧠 LLM processing: 'My phone number is...'
+2025-09-20 03:53:14,643 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-20 03:53:14,858 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'nine seven one...' (14 chars)
+2025-09-20 03:53:14,858 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'nine seven one...' (14 chars)
+2025-09-20 03:53:15,787 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-09-20 03:53:15,858 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'nine seven one three two nine...' (29 chars)
+2025-09-20 03:53:15,858 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'nine seven one three two nine...' (29 chars)
+2025-09-20 03:53:16,894 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): '(971) 329-3012....' (15 chars)
+2025-09-20 03:53:16,894 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): '(971) 329-3012....' (15 chars)
+2025-09-20 03:53:17,169 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (final): '(971) 329-3012....' (15 chars)
+2025-09-20 03:53:17,169 INFO  final-streaming-livekit-optimized [claude_agent.py:514]: 📤 Final transcript queued for streaming: '(971) 329-3012....'
+2025-09-20 03:53:17,169 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (final): '(971) 329-3012....' (15 chars)
+2025-09-20 03:53:17,169 INFO  final-streaming-livekit-optimized [claude_agent.py:514]: 📤 Final transcript queued for streaming: '(971) 329-3012....'
+2025-09-20 03:53:17,170 INFO  final-streaming-livekit-optimized [claude_agent.py:176]: 🧠 LLM started: transcript->LLM latency 2.312s
+2025-09-20 03:53:17,170 INFO  final-streaming-livekit-optimized [claude_agent.py:179]: 🧠 LLM processing: '(971) 329-3012....'
+2025-09-20 03:53:17,170 INFO  final-streaming-livekit-optimized [claude_agent.py:176]: 🧠 LLM started: transcript->LLM latency 2.312s
+2025-09-20 03:53:17,170 INFO  final-streaming-livekit-optimized [claude_agent.py:179]: 🧠 LLM processing: '(971) 329-3012....'
+2025-09-20 03:53:18,543 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-20 03:53:19,726 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-20 03:53:22,894 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-09-20 03:53:24,966 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-09-20 03:53:29,261 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'My address is...' (13 chars)
+2025-09-20 03:53:29,261 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'My address is...' (13 chars)
+2025-09-20 03:53:30,255 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (final): 'My address is Bangalore....' (24 chars)
+2025-09-20 03:53:30,255 INFO  final-streaming-livekit-optimized [claude_agent.py:514]: 📤 Final transcript queued for streaming: 'My address is Bangalore....'
+2025-09-20 03:53:30,255 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (final): 'My address is Bangalore....' (24 chars)
+2025-09-20 03:53:30,255 INFO  final-streaming-livekit-optimized [claude_agent.py:514]: 📤 Final transcript queued for streaming: 'My address is Bangalore....'
+2025-09-20 03:53:30,257 INFO  final-streaming-livekit-optimized [claude_agent.py:176]: 🧠 LLM started: transcript->LLM latency 0.996s
+2025-09-20 03:53:30,257 INFO  final-streaming-livekit-optimized [claude_agent.py:179]: 🧠 LLM processing: 'My address is Bangalore....'
+2025-09-20 03:53:30,257 INFO  final-streaming-livekit-optimized [claude_agent.py:176]: 🧠 LLM started: transcript->LLM latency 0.996s
+2025-09-20 03:53:30,257 INFO  final-streaming-livekit-optimized [claude_agent.py:179]: 🧠 LLM processing: 'My address is Bangalore....'
+2025-09-20 03:53:31,440 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-20 03:53:32,407 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-20 03:53:34,473 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-09-20 03:53:35,709 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-09-20 03:53:40,704 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'Um, how...' (7 chars)
+2025-09-20 03:53:40,704 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'Um, how...' (7 chars)
+2025-09-20 03:53:41,326 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'I'm having Wi Fi...' (16 chars)
+2025-09-20 03:53:41,326 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'I'm having Wi Fi...' (16 chars)
+2025-09-20 03:53:41,815 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (final): 'I'm having Wi Fi issue....' (23 chars)
+2025-09-20 03:53:41,815 INFO  final-streaming-livekit-optimized [claude_agent.py:514]: 📤 Final transcript queued for streaming: 'I'm having Wi Fi issue....'
+2025-09-20 03:53:41,815 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (final): 'I'm having Wi Fi issue....' (23 chars)
+2025-09-20 03:53:41,815 INFO  final-streaming-livekit-optimized [claude_agent.py:514]: 📤 Final transcript queued for streaming: 'I'm having Wi Fi issue....'
+2025-09-20 03:53:41,817 INFO  final-streaming-livekit-optimized [claude_agent.py:176]: 🧠 LLM started: transcript->LLM latency 24.923s
+2025-09-20 03:53:41,817 INFO  final-streaming-livekit-optimized [claude_agent.py:176]: 🧠 LLM started: transcript->LLM latency 24.923s
+2025-09-20 03:53:41,817 INFO  final-streaming-livekit-optimized [claude_agent.py:179]: 🧠 LLM processing: 'I'm having Wi Fi issue....'
+2025-09-20 03:53:41,817 INFO  final-streaming-livekit-optimized [claude_agent.py:179]: 🧠 LLM processing: 'I'm having Wi Fi issue....'
+2025-09-20 03:53:43,193 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-20 03:53:44,523 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-20 03:53:46,248 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-09-20 03:53:48,116 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-09-20 03:53:53,183 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'Yes....' (4 chars)
+2025-09-20 03:53:53,183 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'Yes....' (4 chars)
+2025-09-20 03:53:53,705 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'Yes, please....' (12 chars)
+2025-09-20 03:53:53,705 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'Yes, please....' (12 chars)
+2025-09-20 03:53:54,610 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (final): 'Yes, please....' (12 chars)
+2025-09-20 03:53:54,610 INFO  final-streaming-livekit-optimized [claude_agent.py:514]: 📤 Final transcript queued for streaming: 'Yes, please....'
+2025-09-20 03:53:54,610 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (final): 'Yes, please....' (12 chars)
+2025-09-20 03:53:54,610 INFO  final-streaming-livekit-optimized [claude_agent.py:514]: 📤 Final transcript queued for streaming: 'Yes, please....'
+2025-09-20 03:53:54,612 INFO  final-streaming-livekit-optimized [claude_agent.py:176]: 🧠 LLM started: transcript->LLM latency 0.907s
+2025-09-20 03:53:54,612 INFO  final-streaming-livekit-optimized [claude_agent.py:179]: 🧠 LLM processing: 'Yes, please....'
+2025-09-20 03:53:54,612 INFO  final-streaming-livekit-optimized [claude_agent.py:176]: 🧠 LLM started: transcript->LLM latency 0.907s
+2025-09-20 03:53:54,612 INFO  final-streaming-livekit-optimized [claude_agent.py:179]: 🧠 LLM processing: 'Yes, please....'
+2025-09-20 03:53:55,829 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-20 03:53:56,173 INFO  final-streaming-livekit-optimized [claude_agent.py:1352]: Ticket finalized flag set - ending session
+2025-09-20 03:53:56,173 INFO  final-streaming-livekit-optimized [claude_agent.py:1352]: Ticket finalized flag set - ending session
+2025-09-20 03:53:56,174 INFO  final-streaming-livekit-optimized [claude_agent.py:218]: 🔊 TTS cached: 0.001s
+2025-09-20 03:53:56,174 INFO  final-streaming-livekit-optimized [claude_agent.py:218]: 🔊 TTS cached: 0.001s
+2025-09-20 03:53:56,175 INFO  final-streaming-livekit-optimized [claude_agent.py:236]: ⚡ END-TO-END: 1.565s (Transcript->Audio)
+2025-09-20 03:53:56,175 INFO  final-streaming-livekit-optimized [claude_agent.py:239]: 🎵 Playing: 'Your ticket has been generated and emailed. Thank you — goodbye.'
+2025-09-20 03:53:56,175 INFO  final-streaming-livekit-optimized [claude_agent.py:236]: ⚡ END-TO-END: 1.565s (Transcript->Audio)
+2025-09-20 03:53:56,175 INFO  final-streaming-livekit-optimized [claude_agent.py:239]: 🎵 Playing: 'Your ticket has been generated and emailed. Thank you — goodbye.'
+2025-09-20 03:53:56,805 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-20 03:53:59,287 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-09-20 03:54:00,769 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-09-20 03:54:08,303 INFO  httpx [_client.py:1740]: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2025-09-20 03:54:09,107 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'Thank...' (5 chars)
+2025-09-20 03:54:09,107 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (interim): 'Thank...' (5 chars)
+2025-09-20 03:54:09,556 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (final): 'Thank you....' (10 chars)
+2025-09-20 03:54:09,556 INFO  final-streaming-livekit-optimized [claude_agent.py:514]: 📤 Final transcript queued for streaming: 'Thank you....'
+2025-09-20 03:54:09,556 INFO  final-streaming-livekit-optimized [claude_agent.py:164]: 📝 Transcript received (final): 'Thank you....' (10 chars)
+2025-09-20 03:54:09,556 INFO  final-streaming-livekit-optimized [claude_agent.py:514]: 📤 Final transcript queued for streaming: 'Thank you....'
+2025-09-20 03:54:09,557 INFO  final-streaming-livekit-optimized [claude_agent.py:176]: 🧠 LLM started: transcript->LLM latency 0.001s
+2025-09-20 03:54:09,557 INFO  final-streaming-livekit-optimized [claude_agent.py:179]: 🧠 LLM processing: 'Thank you....'
+2025-09-20 03:54:09,557 INFO  final-streaming-livekit-optimized [claude_agent.py:176]: 🧠 LLM started: transcript->LLM latency 0.001s
+2025-09-20 03:54:09,557 INFO  final-streaming-livekit-optimized [claude_agent.py:179]: 🧠 LLM processing: 'Thank you....'
+2025-09-20 03:54:09,567 WARNING livekit.agents [synchronizer.py:238]: _SegmentSynchronizerImpl.resume called after close
+2025-09-20 03:54:09,567 WARNING livekit.agents [synchronizer.py:238]: _SegmentSynchronizerImpl.resume called after close
+2025-09-20 03:54:09,569 INFO  final-streaming-livekit-optimized [claude_agent.py:1215]: transcript_stream_consumer cancelled
+2025-09-20 03:54:09,569 INFO  final-streaming-livekit-optimized [claude_agent.py:1215]: transcript_stream_consumer cancelled
+2025-09-20 03:54:09,638 INFO  livekit.agents [supervised_proc.py:318]: process exiting
+2025-09-20 03:54:09,643 WARNING livekit.agents [agent_activity.py:1232]: skipping user input, speech scheduling is paused
+2025-09-20 03:54:09,643 WARNING livekit.agents [agent_activity.py:1232]: skipping user input, speech scheduling is paused
+2025-09-20 03:54:09,646 INFO  livekit [_ffi_client.py:167]: livekit::room:1375:livekit::room - disconnected from room with reason: ClientInitiated
+2025-09-20 03:54:09,646 INFO  final-streaming-livekit-optimized [claude_agent.py:1422]: 🏁 FINAL PERFORMANCE METRICS:
+2025-09-20 03:54:09,647 INFO  final-streaming-livekit-optimized [claude_agent.py:1424]:    📊 End-to-End: avg=1.565s, p90=1.565s, p99=1.565s
+2025-09-20 03:54:09,647 INFO  final-streaming-livekit-optimized [claude_agent.py:1425]:    📝 Transcript->LLM: avg=5.756s, p90=16.334s
+2025-09-20 03:54:09,647 INFO  final-streaming-livekit-optimized [claude_agent.py:1426]:    🧠 LLM First Token: avg=0.000s, p90=0.000s
+2025-09-20 03:54:09,647 INFO  final-streaming-livekit-optimized [claude_agent.py:1427]:    💬 LLM->TTS: avg=0.000s, p90=0.000s
+2025-09-20 03:54:09,646 INFO  final-streaming-livekit-optimized [claude_agent.py:1422]: 🏁 FINAL PERFORMANCE METRICS:
+2025-09-20 03:54:09,647 INFO  final-streaming-livekit-optimized [claude_agent.py:1428]:    🔊 TTS Generation: avg=0.002s, p90=0.003s
+2025-09-20 03:54:09,647 INFO  final-streaming-livekit-optimized [claude_agent.py:1429]:    🎵 TTS Playback: avg=0.000s, p90=0.000s
+2025-09-20 03:54:09,647 INFO  final-streaming-livekit-optimized [claude_agent.py:1430]:    💾 Cache Hit Rate: 100.0%
+2025-09-20 03:54:09,647 INFO  final-streaming-livekit-optimized [claude_agent.py:1424]:    📊 End-to-End: avg=1.565s, p90=1.565s, p99=1.565s
+2025-09-20 03:54:09,647 INFO  final-streaming-livekit-optimized [claude_agent.py:1431]:    📈 Throughput: 25 transcripts, 0 LLM chunks, 2 TTS requests
+2025-09-20 03:54:09,647 INFO  final-streaming-livekit-optimized [claude_agent.py:1425]:    📝 Transcript->LLM: avg=5.756s, p90=16.334s
+2025-09-20 03:54:09,647 INFO  final-streaming-livekit-optimized [claude_agent.py:1434]: METRICS_JSON: {"end_to_end": {"count": 1, "avg": 1.5646772384643555, "p50": 1.5646772384643555, "p90": 1.5646772384643555, "p99": 1.5646772384643555, "max": 1.5646772384643555}, "transcript_to_llm": {"count": 8, "avg": 5.755574077367783, "p50": 1.6537103652954102, "p90": 16.333665418624875, "p99": 24.063653354644774, "max": 24.92254090309143}, "llm_first_token": {"count": 0, "avg": 0, "p50": 0, "p90": 0, "p99": 0, "max": 0}, "llm_to_tts": {"count": 0, "avg": 0, "p50": 0, "p90": 0, "p99": 0, "max": 0}, "tts_generation": {"count": 2, "avg": 0.0018579959869384766, "p50": 0.0018579959869384766, "p90": 0.0027948856353759766, "p99": 0.003005685806274414, "max": 0.0030291080474853516}, "tts_playback": {"count": 0, "avg": 0, "p50": 0, "p90": 0, "p99": 0, "max": 0}, "cache_hit_rate": 1.0, "throughput": {"transcripts": 25, "llm_chunks": 0, "tts_requests": 2}}
+2025-09-20 03:54:09,647 INFO  final-streaming-livekit-optimized [claude_agent.py:1426]:    🧠 LLM First Token: avg=0.000s, p90=0.000s
+2025-09-20 03:54:09,647 INFO  final-streaming-livekit-optimized [claude_agent.py:1427]:    💬 LLM->TTS: avg=0.000s, p90=0.000s
+2025-09-20 03:54:09,647 INFO  final-streaming-livekit-optimized [claude_agent.py:1428]:    🔊 TTS Generation: avg=0.002s, p90=0.003s
+2025-09-20 03:54:09,647 INFO  final-streaming-livekit-optimized [claude_agent.py:1429]:    🎵 TTS Playback: avg=0.000s, p90=0.000s
+2025-09-20 03:54:09,647 INFO  final-streaming-livekit-optimized [claude_agent.py:1430]:    💾 Cache Hit Rate: 100.0%
+2025-09-20 03:54:09,647 INFO  final-streaming-livekit-optimized [claude_agent.py:1431]:    📈 Throughput: 25 transcripts, 0 LLM chunks, 2 TTS requests
+2025-09-20 03:54:09,647 INFO  final-streaming-livekit-optimized [claude_agent.py:1434]: METRICS_JSON: {"end_to_end": {"count": 1, "avg": 1.5646772384643555, "p50": 1.5646772384643555, "p90": 1.5646772384643555, "p99": 1.5646772384643555, "max": 1.5646772384643555}, "transcript_to_llm": {"count": 8, "avg": 5.755574077367783, "p50": 1.6537103652954102, "p90": 16.333665418624875, "p99": 24.063653354644774, "max": 24.92254090309143}, "llm_first_token": {"count": 0, "avg": 0, "p50": 0, "p90": 0, "p99": 0, "max": 0}, "llm_to_tts": {"count": 0, "avg": 0, "p50": 0, "p90": 0, "p99": 0, "max": 0}, "tts_generation": {"count": 2, "avg": 0.0018579959869384766, "p50": 0.0018579959869384766, "p90": 0.0027948856353759766, "p99": 0.003005685806274414, "max": 0.0030291080474853516}, "tts_playback": {"count": 0, "avg": 0, "p50": 0, "p90": 0, "p99": 0, "max": 0}, "cache_hit_rate": 1.0, "throughput": {"transcripts": 25, "llm_chunks": 0, "tts_requests": 2}}
+2025-09-20 03:54:21,614 INFO  livekit.agents [worker.py:576]: shutting down worker
+2025-09-20 03:54:23,828 INFO  livekit.agents [worker.py:390]: starting worker
+2025-09-20 03:54:24,045 INFO  livekit.agents [worker.py:801]: registered worker
+2025-09-20 03:54:24,584 INFO  livekit.agents [worker.py:576]: shutting down worker
+2025-09-20 03:54:26,671 INFO  livekit.agents [worker.py:390]: starting worker
+2025-09-20 03:54:26,898 INFO  livekit.agents [worker.py:801]: registered worker
+2025-09-20 03:54:29,962 INFO  livekit.agents [worker.py:576]: shutting down worker
+2025-09-20 03:54:29,970 INFO  final-streaming-livekit-optimized [claude_agent.py:1448]: 🏁 Shutdown metrics: {'end_to_end': {'count': 0, 'avg': 0, 'p50': 0, 'p90': 0, 'p99': 0, 'max': 0}, 'transcript_to_llm': {'count': 0, 'avg': 0, 'p50': 0, 'p90': 0, 'p99': 0, 'max': 0}, 'llm_first_token': {'count': 0, 'avg': 0, 'p50': 0, 'p90': 0, 'p99': 0, 'max': 0}, 'llm_to_tts': {'count': 0, 'avg': 0, 'p50': 0, 'p90': 0, 'p99': 0, 'max': 0}, 'tts_generation': {'count': 0, 'avg': 0, 'p50': 0, 'p90': 0, 'p99': 0, 'max': 0}, 'tts_playback': {'count': 0, 'avg': 0, 'p50': 0, 'p90': 0, 'p99': 0, 'max': 0}, 'cache_hit_rate': 0.0, 'throughput': {'transcripts': 0, 'llm_chunks': 0, 'tts_requests': 0}}
